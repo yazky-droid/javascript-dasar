@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrow Function</title>
+</head>
+<body>
+    
+    <script>
+
+        // Arrow Function
+        // An arrow function is a concise way to write functions in JavaScript. It uses the "=>" syntax and does not have its own "this" context.
+
+        // Example: Basic arrow function
+        const add = (a, b) => a + b;
+        console.log(add(2, 3)); // Output: 5
+
+        // Example: Arrow function with a single parameter
+        const square = x => x * x;
+        console.log(square(4)); // Output: 16
+
+        // Example: Arrow function with no parameters
+        const greet = () => 'Hello!';
+        console.log(greet()); // Output: Hello!
+
+        // Example: Arrow function with multiple statements
+        const multiply = (a, b) => {
+            const result = a * b;
+            return result;
+        };
+        console.log(multiply(3, 4)); // Output: 12
+
+        const sayHello = (name) => {
+            return `Hello, ${name}!`;
+        }
+        console.log(sayHello('Yazky')); // Output: Hello, Yazky!
+    </script>
+</body>
+</html>

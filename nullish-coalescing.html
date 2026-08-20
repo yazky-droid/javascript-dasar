@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>Nullish Coalescing</title>
+</head>
+<body>
+    
+
+    <script>
+        // Nullish Coalescing Operator (??)
+        // The nullish coalescing operator (??) is a logical operator that returns its right-hand side operand when its left-hand side operand is null or undefined, and otherwise returns its left-hand side operand.
+        
+        let foo = null ?? 'default string';
+        console.log(foo); // Output: 'default string'
+
+        let bar = undefined ?? 'default string';
+        console.log(bar); // Output: 'default string'
+
+        let baz = 0 ?? 'default string';
+        console.log(baz); // Output: 0
+
+        let qux = '' ?? 'default string';
+        console.log(qux); // Output: ''
+    </script>
+</body>
+</html>

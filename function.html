@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function</title>
+</head>
+<body>
+    
+
+    <script>
+
+        // Function
+        // A function is a block of code designed to perform a particular task. It is executed when "called" or "invoked". Functions can take parameters and return values.
+
+        // Syntax:
+        // function functionName(parameters) {
+        //     // code block to be executed
+        // }
+
+        // Example: A simple function that adds two numbers
+        function add(a, b) {
+            return a + b;
+        }
+
+        const sum = add(5, 3);
+        console.log(sum); // Output: 8
+
+        // Example: A function that greets a user
+        function greet(name) {
+            console.log(`Hello, ${name}!`);
+        }
+
+        greet('Alice'); // Output: Hello, Alice!
+
+        // Function Parameters and Arguments
+        // Parameters are the names listed in the function definition, while arguments are the real values passed to the function when it is called.
+
+
+        // Example: A function with multiple parameters
+        function multiply(x, y) {
+            return x * y;
+        }
+
+        const product = multiply(4, 6);
+        console.log(product); // Output: 24
+
+        // Function Return Values
+        // A function can return a value using the return statement. If no return statement is specified, the function returns undefined by default.
+
+        // Example: A function that returns the square of a number
+        function square(num) {
+            return num * num;
+        }
+
+        const squaredValue = square(5);
+        console.log(squaredValue); // Output: 25
+
+        // Rest Parameters
+        // Rest parameters allow a function to accept an indefinite number of arguments as an array.
+        function sumAll(...numbers) {
+            return numbers.reduce((acc, curr) => acc + curr, 0);
+        }
+
+        const total = sumAll(1, 2, 3, 4, 5);
+        console.log(total); // Output: 15
+
+        function sumFruits(name, ...data) {
+            let total = 0;
+            for (const item of data) {
+                total += item;
+            }
+            console.log(`${name}: ${total}`);
+        }
+
+        sumFruits('Alice', 5, 10, 15); // Output: Alice: 30
+    </script>
+</body>
+</html>

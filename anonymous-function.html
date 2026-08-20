@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anonymous Function</title>
+</head>
+<body>
+    
+    <script>
+
+        // Anonymous Function
+        // An anonymous function is a function that does not have a name. It is often used as an argument to other functions or assigned to a variable.
+
+        // Example: Assigning an anonymous function to a variable
+        const greet = function(name) {
+            return `Hello, ${name}!`;
+        };
+
+        console.log(greet('Alice')); // Output: Hello, Alice!
+
+        // Example: Using an anonymous function as a callback
+        const numbers = [1, 2, 3, 4, 5];
+        const squaredNumbers = numbers.map(function(num) {
+            return num * num;
+        });
+
+        console.log(squaredNumbers); // Output: [1, 4, 9, 16, 25]
+
+        let say = function(name) {
+            console.log(`Hello, ${name}!`);
+        }
+
+        say('Yazky'); // Output: Hello, Yazky!
+
+        function giveMeName(callback) {
+            callback("Yazky");
+        }
+
+        giveMeName(say); // Output: Hello, Yazky!
+        giveMeName(function(name) {
+            console.log(`Hello, ${name}!`);
+        }); // Output: Hello, Yazky!
+    </script>
+</body>
+</html>

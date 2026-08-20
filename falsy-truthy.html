@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Falsy and Truthy</title>
+</head>
+<body>
+    
+
+    <script>
+        // Falsy and Truthy Values
+        // In JavaScript, values can be classified as either "falsy" or "truthy". Falsy values are those that evaluate to false in a boolean context, while truthy values evaluate to true.
+
+        // Falsy values include:
+        // - false
+        // - 0
+        // - -0
+        // - 0n (BigInt zero)
+        // - ""
+        // - null
+        // - undefined
+        // - NaN
+
+        // All other values are considered truthy.
+
+        const falsyValues = [false, 0, -0, 0n, "", null, undefined, NaN];
+        const truthyValues = [true, 1, -1, "hello", [], {}, function() {}, Symbol()];
+
+        console.log("Falsy Values:");
+        falsyValues.forEach(value => {
+            console.log(`${value} is ${Boolean(value) ? 'truthy' : 'falsy'}`);
+        });
+
+        console.log("\nTruthy Values:");
+        truthyValues.forEach(value => {
+            console.log(`${value} is ${Boolean(value) ? 'truthy' : 'falsy'}`);
+        });
+    </script>
+</body>
+</html>

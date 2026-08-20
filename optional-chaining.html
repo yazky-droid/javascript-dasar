@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Optional Chaining</title>
+</head>
+<body>
+    
+
+    <script>
+        // Optional Chaining Operator (?.)
+        // The optional chaining operator (?.) allows you to access deeply nested properties of an object without having to check if each reference in the chain is valid. If any reference in the chain is null or undefined, the expression short-circuits and returns undefined.
+
+        const user = {
+            name: 'John Doe',
+            address: {
+                street: '123 Main St',
+                city: 'Anytown',
+                zip: '12345'
+            }
+        };
+
+        // Accessing a nested property safely
+        const street = user.address?.street;
+        console.log(street); // Output: '123 Main St'
+
+        // Accessing a non-existent property safely
+        const country = user.address?.country;
+        console.log(country); // Output: undefined
+
+        // Accessing a deeply nested property safely
+        const zip = user.address?.zip;
+        console.log(zip); // Output: '12345'
+
+        // Accessing a property on a null object
+        const phone = user.contact?.phone;
+        console.log(phone); // Output: undefined
+    </script>
+</body>
+</html>

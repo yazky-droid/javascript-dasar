@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destructuring</title>
+</head>
+<body>
+    
+    <script>
+
+        // Destructuring Assignment
+        // Destructuring assignment is a syntax that allows you to unpack values from arrays or properties from objects into distinct variables.
+
+        // Array Destructuring
+        const numbers = [1, 2, 3];
+        const [first, second, third] = numbers;
+        console.log(first);  // Output: 1
+        console.log(second); // Output: 2
+        console.log(third);  // Output: 3
+
+        const names = ['Alice', 'Bob', 'Charlie'];
+
+        const [name1, name2, name3] = names;
+        const firstName = names[0];
+        const secondName = names[1];
+        const thirdName = names[2];
+        console.log(name1); // Output: Alice
+        console.log(name2); // Output: Bob
+        console.log(name3); // Output: Charlie
+        console.log(firstName); // Output: Alice
+        console.log(secondName); // Output: Bob
+        console.log(thirdName); // Output: Charlie
+
+        // Object Destructuring
+        const person = {
+            firstNamePerson: 'John',
+            lastName: 'Doe',
+            age: 30,
+            address: {
+                city: 'New York',
+                country: 'USA'
+            },
+            hobbies: ['reading', 'traveling', 'coding']
+        };
+        const { firstNamePerson, lastName, age, address, hobbies } = person;
+        
+        //destructuring with nested objects
+        const { address: { city, country } } = person;
+
+        // Nested Destructuring
+        const nestedArray = [1, [2, 3]];
+        const [one, [two, three]] = nestedArray;
+        console.log(one);   // Output: 1
+        console.log(two);   // Output: 2
+        console.log(three); // Output: 3
+
+        const nestedObject = { a: { b: { c: 42 } } };
+        const { a: { b: { c } } } = nestedObject;
+        console.log(c); // Output: 42
+    </script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recursive Function</title>
+</head>
+<body>
+    
+    <script>
+
+        // Recursive Function
+        // A recursive function is a function that calls itself in order to solve a problem. It typically has a base case to terminate the recursion and prevent infinite loops.
+
+        // Example: Factorial function using recursion
+        function factorial(n) {
+            if (n === 0) { // Base case
+                return 1;
+            } else {
+                return n * factorial(n - 1); // Recursive case
+            }
+        }
+
+        console.log(factorial(5)); // Output: 120
+
+        // Example: Fibonacci sequence using recursion
+        function fibonacci(n) {
+            if (n <= 1) { // Base case
+                return n;
+            } else {
+                return fibonacci(n - 1) + fibonacci(n - 2); // Recursive case
+            }
+        }
+
+        console.log(fibonacci(6)); // Output: 8
+
+        function factorialLoop(n) {
+            let result = 1;
+            for (let i = 1; i <= n; i++) {
+                result *= i;
+            }
+            return result;
+        }
+    </script>
+</body>
+</html>

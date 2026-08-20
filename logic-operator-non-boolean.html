@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logic Operators with Non-Boolean Values</title>
+</head>
+<body>
+    
+
+    <script>
+        // Logic Operators with Non-Boolean Values
+        // In JavaScript, logical operators (&&, ||, and !) can be used with non-boolean values. The result of these operations depends on the truthiness or falsiness of the operands.
+
+        // Logical AND (&&)
+        // The && operator returns the first falsy value it encounters or the last value if all are truthy.
+        const a = 0 && "Hello"; // 0 is falsy, so it returns 0
+        const b = "World" && "Hello"; // Both are truthy, so it returns "Hello"
+        console.log(a); // Output: 0
+        console.log(b); // Output: "Hello"
+
+        // Logical OR (||)
+        // The || operator returns the first truthy value it encounters or the last value if all are falsy.
+        const c = null || "Default"; // null is falsy, so it returns "Default"
+        const d = "" || 42; // "" is falsy, so it returns 42
+        console.log(c); // Output: "Default"
+        console.log(d); // Output: 42
+
+        // Logical NOT (!)
+        // The ! operator converts a value to its boolean opposite.
+        const e = !true; // false
+        const f = !0;    // true (0 is falsy)
+        console.log(e); // Output: false
+        console.log(f); // Output: true
+    </script>
+</body>
+</html>

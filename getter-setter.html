@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getter and Setter</title>
+</head>
+<body>
+    
+    <script>
+
+        // Getter and Setter
+        // Getters and setters are special methods that allow you to define how to access and modify the properties of an object.
+
+        const person = {
+            firstName: 'John',
+            lastName: 'Doe',
+            get fullName() {
+                return `${this.firstName} ${this.lastName}`;
+            },
+            set fullName(name) {
+                const parts = name.split(' ');
+                this.firstName = parts[0];
+                this.lastName = parts[1];
+            }
+        };
+
+        console.log(person.fullName); // Output: John Doe
+
+        person.fullName = 'Jane Smith';
+        console.log(person.firstName); // Output: Jane
+        console.log(person.lastName);  // Output: Smith
+    </script>
+</body>
+</html>
