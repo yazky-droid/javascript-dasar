@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Field - Public and Private</title>
+</head>
+<body>
+    
+
+    <script>
+
+        // Class Field - Public and Private
+        // In JavaScript, class fields can be defined as public or private. Public fields are accessible from outside the class, while private fields are only accessible within the class.
+
+        class MyClass {
+            // Public field
+            publicField = 'I am a public field';
+
+            // Private field
+            #privateField = 'I am a private field';
+
+            getPrivateField() {
+                return this.#privateField;
+            }
+        }
+
+        const myInstance = new MyClass();
+        console.log(myInstance.publicField); // Output: I am a public field
+        console.log(myInstance.getPrivateField()); // Output: I am a private field
+
+        // Trying to access the private field directly will result in an error
+        // console.log(myInstance.#privateField); // SyntaxError: Private field '#privateField' must be declared in an enclosing class
+
+        // private field class Counter
+        class Counter {
+            #count = 0; // Private field
+
+            increment() {
+                this.#count++;
+            }
+
+            decrement() {
+                this.#count--;
+            }
+
+            getCount() {
+                return this.#count;
+            }
+        }
+
+        const counter = new Counter();
+
+        counter.increment();
+        console.log(counter.getCount()); // Output: 1
+        
+    </script>
+</body>
+</html>

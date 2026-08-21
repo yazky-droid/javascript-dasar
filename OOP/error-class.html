@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error Class</title>
+</head>
+<body>
+    
+
+    <script>
+
+        // Error Class
+        // In JavaScript, the Error class is a built-in class that represents an error that occurs during the execution of a program. You can create custom error classes by extending the Error class.
+
+        class CustomError extends Error {
+            constructor(message) {
+                super(message);
+                this.name = 'CustomError';
+            }
+        }
+
+        try {
+            throw new CustomError('This is a custom error message.');
+        } catch (error) {
+            console.log(error.name); // Output: CustomError
+            console.log(error.message); // Output: This is a custom error message.
+            console.log(error.stack); // Output: stack trace
+        }
+
+        class validationError extends Error {
+            constructor(message) {
+                super(message);
+                this.name = 'ValidationError';
+            }
+        }
+
+        try {
+            throw new validationError('This is a validation error message.');
+        } catch (error) {
+            console.log(error.name); // Output: ValidationError
+            console.log(error.message); // Output: This is a validation error message.
+            console.log(error.stack); // Output: stack trace
+        }
+
+        
+    </script>
+</body>
+</html>

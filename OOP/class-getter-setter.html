@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Getter and Setter</title>
+</head>
+<body>
+    
+
+    <script>
+
+        // Class Getter and Setter
+        // In JavaScript, classes can have getter and setter methods that allow you to define how to access and modify the properties of an object.
+
+        class Person {
+            constructor(firstName, lastName) {
+                this.firstName = firstName;
+                this.lastName = lastName;
+            }
+
+            get fullName() {
+                return `${this.firstName} ${this.lastName}`;
+            }
+
+            set fullName(name) {
+                const parts = name.split(' ');
+                this.firstName = parts[0];
+                this.lastName = parts[1];
+            }
+        }
+
+        const person = new Person('Yazky', 'Saputra');
+        console.log(person.fullName); // Output: Yazky Saputra
+
+        person.fullName = 'Valine Tiara';
+        console.log(person.firstName); // Output: Valine
+        console.log(person.lastName);  // Output: Tiara
+    </script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Inheritance</title>
+</head>
+<body>
+    
+
+    <script>
+
+        // Class Inheritance
+        // In JavaScript, classes can inherit from other classes using the 'extends' keyword. This allows a class to inherit properties and methods from a parent class.
+
+        class Animal {
+            constructor(name) {
+                this.name = name;
+            }
+
+            speak() {
+                console.log(`${this.name} makes a noise.`);
+            }
+        }
+
+        class Dog extends Animal {
+            speak() {
+                console.log(`${this.name} barks.`);
+            }
+        }
+
+        const dog = new Dog('Rex');
+        dog.speak(); // Output: Rex barks.
+
+        class Cat extends Animal {
+            speak() {
+                console.log(`${this.name} meows.`);
+            }
+        }
+
+        const cat = new Cat('Whiskers');
+        cat.speak(); // Output: Whiskers meows.
+
+        class Employee {
+            work() {
+                console.log(`${this.name} is working.`);
+            }
+        }
+
+        class Manager extends Employee {
+            constructor(name) {
+                super();
+                this.name = name;
+            }
+
+            manage() {
+                console.log(`${this.name} is managing the team.`);
+            }
+        }
+
+        const manager = new Manager('Yazky');
+        manager.work(); // Output: Yazky is working.
+        manager.manage(); // Output: Yazky is managing the team.
+
+    </script>
+</body>
+</html>

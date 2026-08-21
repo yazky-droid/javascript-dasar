@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Super Method</title>
+</head>
+<body>
+    
+
+    <script>
+
+        // Class Super Method
+        // In JavaScript, the 'super' keyword is used to call methods on an object's parent class. This is particularly useful in class inheritance when you want to extend or override methods from the parent class.
+
+        class Animal {
+            constructor(name) {
+                this.name = name;
+            }
+
+            speak() {
+                console.log(`${this.name} makes a noise.`);
+            }
+        }
+
+        class Dog extends Animal {
+            speak() {
+                super.speak(); // Call the parent class method
+                console.log(`${this.name} barks.`);
+            }
+        }
+
+        const dog = new Dog('Rex');
+        dog.speak(); 
+        // Output:
+        // Rex makes a noise.
+        // Rex barks.
+
+        class Cat extends Animal {
+            speak() {
+                super.speak(); // Call the parent class method
+                console.log(`${this.name} meows.`);
+            }
+        }
+
+        const cat = new Cat('Whiskers');
+        cat.speak(); 
+        // Output:
+        // Whiskers makes a noise.
+        // Whiskers meows.
+    </script>
+</body>
+</html>

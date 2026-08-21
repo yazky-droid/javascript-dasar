@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constructor Inheritance</title>
+</head>
+<body>
+    
+    <script>
+
+        // Constructor Function Inheritance
+        // In JavaScript, constructor functions can be used to create objects and establish inheritance between them
+
+        function Person(name, age) {
+            this.name = name;
+            this.age = age;
+        }
+
+        Person.prototype.greet = function() {
+            console.log(`Hello, my name is ${this.name} and I am ${this.age} years old.`);
+        };
+
+        function Student(name, age, grade) {
+            Person.call(this, name, age); // Call the parent constructor
+            this.grade = grade;
+        }
+
+        Student.prototype = Object.create(Person.prototype); // Inherit from Person
+        Student.prototype.constructor = Student; // Set the constructor property
+
+        Student.prototype.study = function() {
+            console.log(`${this.name} is studying in grade ${this.grade}.`);
+        };
+
+        const student1 = new Student('Alice', 20, 'A');
+        student1.greet(); // Output: Hello, my name is Alice and I am 20 years old.
+        student1.study(); // Output: Alice is studying in grade A.
+
+        const student2 = new Student('Bob', 22, 'B');
+        student2.greet(); // Output: Hello, my name is Bob and I am 22 years old.
+        student2.study(); // Output: Bob is studying in grade B.
+
+
+        function Employee(name, age, position) {
+            Person.call(this, name, age); // Call the parent constructor
+            this.position = position;
+            
+        }
+
+
+    </script>
+</body>
+</html>

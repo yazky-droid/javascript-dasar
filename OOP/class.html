@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class</title>
+</head>
+<body>
+    
+
+    <script>
+
+        // Class
+        // In JavaScript, a class is a blueprint for creating objects. It encapsulates data and behavior related to that data.
+
+        class Person {
+            constructor(firstName, lastName) {
+                this.firstName = firstName;
+                this.lastName = lastName;
+            }
+
+            get fullName() {
+                return `${this.firstName} ${this.lastName}`;
+            }
+
+            set fullName(name) {
+                const parts = name.split(' ');
+                this.firstName = parts[0];
+                this.lastName = parts[1];
+            }
+
+            // method
+            greet() {
+                console.log(`Hello, my name is ${this.fullName}`);
+            }
+        }
+
+        const person1 = new Person('Yazky', 'Saputra');
+        person1.greet(); // Output: Hello, my name is Yazky Saputra
+
+        person1.fullName = 'Alice Smith';
+        person1.greet(); // Output: Hello, my name is Alice Smith
+
+        // Explanation:
+
+        // The class syntax in JavaScript provides a more concise and clear way to create objects and handle inheritance compared to the traditional prototype-based approach. It allows you to define a constructor, methods, and getters/setters in a single structure. Classes can also be extended to create subclasses, enabling inheritance and code reuse.
+
+
+    </script>
+</body>
+</html>

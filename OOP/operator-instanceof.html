@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InstanceOf Operator</title>
+</head>
+<body>
+    
+    <script>
+
+        // InstanceOf Operator
+        // The instanceof operator tests whether an object has in its prototype chain the prototype property of a constructor. It returns true if the object is an instance of the constructor, and false otherwise.
+
+        class Animal {}
+        class Dog extends Animal {}
+
+        const dog = new Dog();
+
+        console.log(dog instanceof Dog);    // Output: true
+        console.log(dog instanceof Animal); // Output: true
+        console.log(dog instanceof Object);  // Output: true
+        console.log(dog instanceof Array);   // Output: false
+
+        // to check an instance of we use instaceof not typeof because type of will return object for all objects and it will not tell us if the object is an instance of a specific class or constructor function.
+    </script>
+</body>
+</html>
